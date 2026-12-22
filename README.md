@@ -1,3 +1,5 @@
+**Discord:** https://discord.gg/5xEezr7ku
+
 # Volky Tolky
 
 Volkyport — free game ports for RG353V, R36S and similar handhelds. We make classic games playable in Turkish.
