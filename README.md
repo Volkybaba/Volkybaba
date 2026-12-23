@@ -4,7 +4,7 @@
 
 Volkyport — free game ports for RG353V, R36S and similar handhelds. We make classic games playable in Turkish.
 
-**İlgi alanları / Interests:** Antikythera, El Cezerî, C. Babbage, Enigma, ENIAC, 4004, Cray-1, C64, Web, Dreamcast, PS2, iPhone, D-Wave One, AI
+**İlgi alanları / Interests:** Antikythera, El Cezerî, C. Babbage, Enigma, ENIAC, 4004, Cray-1, C64, Web, Dreamcast, PS2, ASIMO, iPhone, D-Wave One, AI
 
 ## Support / Destek
 
